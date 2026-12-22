@@ -1,0 +1,6 @@
+import {
+  "964893486/cn-workday/src" @workday,
+  "moonbitlang/core/env",
+}
+
+pkgtype(kind: "executable")
